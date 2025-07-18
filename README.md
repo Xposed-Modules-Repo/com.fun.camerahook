@@ -10,6 +10,7 @@ FixWeXposed，微X模块，一键修复，微X复活。
 
 # 抖音业务
  - 逗音-HB秒
+ - [演示视频](https://youtube.com/shorts/i3RWn924XIw?si=es7KiBQ5taFx6wR9)
 
 # 其他业务
  - 定制Xposed模块
