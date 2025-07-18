@@ -8,10 +8,14 @@ FixWeXposed，微X模块，一键修复，微X复活。
 <br>
 [群组](https://t.me/+MxZ53EWXDr4zN2E0)
 
+# 抖音业务
+ - 逗音-HB秒
+
 # 其他业务
  - 定制Xposed模块
  - 定制各类软件
  - 定制软件功能
+
 
 # 捐赠
 <div align="center">
