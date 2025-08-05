@@ -41,6 +41,3 @@ FixWeXposed，微X模块，一键修复，微X复活。
 
 
 # 捐赠
-<div align="center">
-<img src="u.png" width = "50%" height = "auto" alt="图片名称" align=center />
-</div>
