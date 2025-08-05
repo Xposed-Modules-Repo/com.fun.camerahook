@@ -2,6 +2,7 @@
 FixWeXposed，微X模块，一键修复，微X复活。
 <b>
 专治各种疑难杂症，无脑操作，一键操作，解放双手。
+<a href="https://github.com/Xposed-Modules-Repo/com.fun.camerahook/releases"><img alt="GitHub all releases" src="https://img.shields.io/github/downloads/Xposed-Modules-Repo/com.fun.camerahook/total?label=Downloads"></a>
 
 # 效果展示
 <div align="center">
